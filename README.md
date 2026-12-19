@@ -10,20 +10,19 @@ This repository hosts the expert-curated evaluation benchmarks, statistical anal
 ## Directory Structure
 
 ```text
-├── data/
-│   ├── evaluation_dataset.xlsx         # v1.0 Initial Expert Gold Standard (2025)
-│   └── Adjudicated Gold Standard.csv   # v2.0 Expert-Adjudicated Gold Standard (2026)
-├── scripts/
-│   ├── analyze_3llms.py                # Statistical evaluation and Chi-Square analysis script
-│   ├── draw_latency_tradeoff.py        # Computational efficiency vs. accuracy tradeoff plot
-│   ├── draw_radar_chart.py             # Multi-dimensional radar performance chart
-│   └── draw_flowcharts.py              # Methodology and agent workflow diagrams
 ├── figures/
-│   ├── latency_tradeoff.png            # Tradeoff visualization (Accuracy vs. Latency)
+│   ├── latency_tradeoff.png           # Tradeoff visualization (Accuracy vs. Latency)
 │   ├── radar_performance_comparison.png # Performance profile across metadata fields
-│   └── overall_tradeoff.png            # Consolidated performance overview
-├── LICENSE                             # MIT License
-└── README.md                           # Repository documentation
+│   └── overall_tradeoff.png           # Consolidated performance overview
+├── scripts/
+│   ├── analyze_3llms.py               # Statistical evaluation and Chi-Square analysis script
+│   ├── draw_latency_tradeoff.py       # Computational efficiency vs. accuracy tradeoff plot
+│   ├── draw_radar_chart.py            # Multi-dimensional radar performance chart
+│   └── draw_flowcharts.py             # Methodology and agent workflow diagrams
+├── Adjudicated Gold Standard.csv      # v2.0 Expert-Adjudicated Gold Standard (2026)
+├── gold_std_dataset.xlsx              # v1.0 Initial Expert Gold Standard (2025)
+├── LICENSE                            # MIT License
+└── README.md                          # Repository documentation
 ```
 
 ---
@@ -32,8 +31,8 @@ This repository hosts the expert-curated evaluation benchmarks, statistical anal
 
 Both benchmark versions were independently curated by two domain specialists against primary evidence (manuscript front-matter, Elsevier Scopus CiteScore, SCImago SJR, and QS World University Rankings tables) with disagreements resolved by consensus:
 
-- **v1.0 (`data/evaluation_dataset.xlsx`, Sheet: `Gold Std`):** Compiled in 2025 using bibliometric releases available at initial collection and used in the standalone LLM benchmark (*Nonting et al., 2026, ETASR*).
-- **v2.0 (`data/Adjudicated Gold Standard.csv`):** Compiled in 2026 after discrepancies surfaced during agentic workflow testing prompted the two domain specialists to re-examine flagged records by consensus. It incorporates temporal updates from refreshed online DOI metadata as well as newly released annual Scopus CiteScore, SCImago SJR, and QS World University Rankings tables, and is used in the **CRISCurator** agentic MCP benchmark study.
+- **v1.0 (`gold_std_dataset.xlsx`, Sheet: `Gold Std`):** Compiled in 2025 using bibliometric releases available at initial collection and used in the standalone LLM benchmark (*Nonting et al., 2026, ETASR*).
+- **v2.0 (`Adjudicated Gold Standard.csv`):** Compiled in 2026 after discrepancies surfaced during agentic workflow testing prompted the two domain specialists to re-examine flagged records by consensus. It incorporates temporal updates from refreshed online DOI metadata as well as newly released annual Scopus CiteScore, SCImago SJR, and QS World University Rankings tables, and is used in the **CRISCurator** agentic MCP benchmark study.
 
 ---
 
